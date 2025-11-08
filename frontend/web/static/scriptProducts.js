@@ -1,6 +1,4 @@
-// Obtener las URLs desde las variables del template
-const PRODUCTS_SERVICE_URL = '{{ products_service_url }}';
-const ORDERS_SERVICE_URL = '{{ orders_service_url }}';
+// Las URLs se obtienen del template HTML (ya están definidas allí)
 
 function getProducts() {
     fetch(`${PRODUCTS_SERVICE_URL}/api/products`, {

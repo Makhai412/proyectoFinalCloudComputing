@@ -1,6 +1,6 @@
 
-CREATE DATABASE IF NOT EXISTS myflaskapp;
-USE myflaskapp;
+CREATE DATABASE IF NOT EXISTS microstore;
+USE microstore;
 
 -- Tabla de usuarios
 CREATE TABLE IF NOT EXISTS users (
